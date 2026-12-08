@@ -1,4 +1,17 @@
 {
   "version": 1,
-  "stories": []
+  "stories": [
+    {
+      "id": "astra-and-the-zodiacs",
+      "title": "Astra And The Zodiacs",
+      "fileName": "astra_and_the_zodiacs.pdf",
+      "pdfUrl": "https://github.com/bardz04/bedtime-stories-catalog/releases/download/stories-library/astra_and_the_zodiacs.pdf"
+    },
+    {
+      "id": "nola-and-the-dreamland-door",
+      "title": "Nola And The Dreamland Door",
+      "fileName": "nola_and_the_dreamland_door.pdf",
+      "pdfUrl": "https://github.com/bardz04/bedtime-stories-catalog/releases/download/stories-library/nola_and_the_dreamland_door.pdf"
+    }
+  ]
 }
