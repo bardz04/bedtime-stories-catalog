@@ -1,6 +1,8 @@
 name: Update Stories Catalog
 
 on:
+  schedule:
+    - cron: "0 * * * *"
   release:
     types: [published, edited]
   push:
